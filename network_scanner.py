@@ -1,9 +1,10 @@
-#!/usr/bin/env python3
+All IP addresses in this project are placeholder examples for demonstration purposes only
 """
 Network Security Scanner
 Author: Houcine Akozdem
 Description: Automated network scanning tool using Nmap.
-             Discovers hosts, open ports, running services and generates a report.
+
+             
 Usage: python3 network_scanner.py --target 192.168.1.0/24
 """
 
