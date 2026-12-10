@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+All IP addresses in this project are placeholder examples for demonstration purposes only
+
 """
 Wireshark PCAP Analyzer
 Author: Houcine Akozdem
